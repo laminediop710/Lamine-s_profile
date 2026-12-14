@@ -1,35 +1,81 @@
-## Mouhamadou Lamine Diop
+# Mouhamadou Lamine Diop
 
-Data Analyst junior, orienté Business Intelligence · SQL, Power BI, Python
+### Data Analyst junior, orienté BI · SQL · Power BI · Python
 
-Ingénieur ESIGELEC (2026). J'ai passé 10 mois chez Sonatel-Orange, à Dakar, à analyser des données clients pour les équipes marketing : scoring, détection du churn, reporting automatisé. Je cherche aujourd'hui un premier poste de Data Analyst ou de consultant BI en France, disponible tout de suite.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mouhamadoulaminediop)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?logo=gmail&logoColor=white)](mailto:mouhamadoulamine.diop710@gmail.com)
+![Noisy-le-Grand](https://img.shields.io/badge/Île--de--France-disponible%20tout%20de%20suite-2E7D32)
 
-### Ce que j'ai fait chez Sonatel-Orange
+---
 
-- Modèle de scoring des clients d'une plateforme de jeux, pour cibler les campagnes marketing
-- Détection des clients à risque de churn avec des modèles de machine learning (Python)
-- Identification des clients multi-SIM à partir des données d'usage
-- Automatisation de reportings récurrents (SQL, Excel/VBA) et tableaux de bord de suivi des KPI
+## Mon parcours
 
-Ces projets portaient sur des données internes : ils ne sont pas publiés ici. Les repositories ci-dessous reprennent les mêmes méthodes sur des données publiques.
+J'ai commencé l'analyse de données chez Sonatel-Orange, à Dakar, sur les données clients d'un opérateur télécom, pour des équipes marketing qui voulaient savoir qui cibler, qui allait partir et ce que rapportaient leurs campagnes.
 
-### Projets
+En 10 mois de stage (2023, puis janvier à juillet 2025), j'ai travaillé sur :
 
-| Projet | Question métier | Outils | Statut |
-|---|---|---|---|
-| Churn d'abonnés | Quels abonnés vont résilier, et pourquoi ? | Python, SQL, Power BI | En cours |
-| Ventes e-commerce (Olist) | Les retards de livraison font-ils baisser les notes clients ? | PostgreSQL, Excel, Power BI | En cours |
-| Disponibilité Vélib' en temps réel | Quand et où les stations sont-elles vides ? | API, Python, PostgreSQL, Power BI | En cours |
+- le scoring des clients d'une plateforme de jeux, pour cibler les campagnes ;
+- la détection des clients à risque de churn, avec des modèles de machine learning en Python ;
+- l'identification des clients multi-SIM à partir des données d'usage ;
+- l'automatisation de reportings récurrents (SQL, Excel/VBA) et des tableaux de bord de suivi des KPI.
 
-### Outils
+Ces analyses portaient sur des données internes, donc elles ne sont pas publiées ici. Les projets ci-dessous reprennent les mêmes méthodes sur des données publiques.
 
-- Bases de données : SQL (PostgreSQL)
-- Visualisation et BI : Power BI, DAX, Excel
-- Programmation : Python (pandas), VBA
-- ETL : Talend
+Diplômé ingénieur de l'ESIGELEC en 2026, je cherche un premier poste de Data Analyst ou de consultant BI, partout en France.
+
+---
+
+## Ma façon de travailler
+
+Chaque projet part d'une question métier et va jusqu'à une recommandation :
+
+```
+Données brutes → nettoyage (Python, Talend) → analyse (SQL, PostgreSQL) → modèle de données (étoile) → dashboard Power BI → recommandations
+```
+
+---
+
+## Projets
+
+### Churn d'abonnés · en cours
+
+**Python · SQL · Power BI**
+
+- Question : quels abonnés vont résilier, et pour quelles raisons ?
+- Approche : segmentation des abonnés, modèle de prédiction du churn, dashboard des clients à risque
+- Focus : marketing, rétention client (le sujet que je traitais chez Sonatel-Orange)
+
+### Ventes e-commerce Olist · en cours
+
+**PostgreSQL · Excel · Power BI**
+
+- Question : les retards de livraison font-ils baisser les notes des clients ?
+- Données : 100 000 commandes brésiliennes réparties sur 8 tables liées
+- Focus : requêtes SQL multi-tables, modélisation, KPI de ventes et de livraison
+
+### Vélib' en temps réel · en cours
+
+**API · Python · PostgreSQL · Power BI**
+
+- Question : à quelles heures et dans quels quartiers les stations sont-elles vides ?
+- Approche : collecte automatique des données de l'API open data, historique de plusieurs semaines, dashboard mis à jour
+- Focus : pipeline de données automatisé, données temps réel
+
+---
+
+## Outils
+
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logoColor=white)
+![VBA](https://img.shields.io/badge/VBA-217346?style=for-the-badge&logoColor=white)
+![Talend](https://img.shields.io/badge/Talend-FF6D70?style=for-the-badge&logoColor=white)
 
 Langues : français courant, anglais B2
 
-### Me contacter
+---
 
-[LinkedIn](https://www.linkedin.com/in/mouhamadoulaminediop) · mouhamadoulamine.diop710@gmail.com
+Un projet vous intéresse ou vous recrutez ? Écrivez-moi à mouhamadoulamine.diop710@gmail.com ou sur [LinkedIn](https://www.linkedin.com/in/mouhamadoulaminediop).

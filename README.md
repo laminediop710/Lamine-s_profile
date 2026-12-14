@@ -13,12 +13,20 @@
 
 J'ai commencé l'analyse de données chez Sonatel-Orange, à Dakar, sur les données clients d'un opérateur télécom, pour des équipes marketing qui voulaient savoir qui cibler, qui allait partir et ce que rapportaient leurs campagnes.
 
-En 10 mois de stage (2023, puis janvier à juillet 2025), j'ai travaillé sur :
+J'ai fait deux stages chez Sonatel-Orange, soit 10 mois au total.
 
-- le scoring des clients d'une plateforme de jeux, pour cibler les campagnes ;
-- la détection des clients à risque de churn, avec des modèles de machine learning en Python ;
-- l'identification des clients multi-SIM à partir des données d'usage ;
-- l'automatisation de reportings récurrents (SQL, Excel/VBA) et des tableaux de bord de suivi des KPI.
+**Data Analyst marketing et machine learning, stage ingénieur (janvier à juillet 2025)**
+
+- automatisation des reportings hebdomadaires : **temps de production des rapports réduit de 50 %** ;
+- identification des clients multi-SIM à partir des signaux d'usage, avec des règles d'attribution : **40 % du parc analysé identifié comme multi-SIM** ;
+- détection du churn sur les clients d'un jeu par SMS : **23 % des clients repérés comme à risque de départ**, ce qui permettait au marketing d'agir plus tôt ;
+- scoring des joueurs d'une plateforme de gaming (modèles de classification en Python), pour cibler les campagnes ;
+- tableaux de bord Power BI de suivi des KPI pour les équipes métier.
+
+**Data Analyst, stage (juillet à septembre 2023)**
+
+- traitement et structuration de données pour des analyses opérationnelles ;
+- programme Python qui remplit automatiquement une base de données à partir de fichiers Excel.
 
 Ces analyses portaient sur des données internes, donc elles ne sont pas publiées ici. Les projets ci-dessous reprennent les mêmes méthodes sur des données publiques.
 

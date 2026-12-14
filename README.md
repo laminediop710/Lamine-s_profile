@@ -4,7 +4,8 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mouhamadoulaminediop)
 [![E-mail](https://img.shields.io/badge/E--mail-D14836?logo=gmail&logoColor=white)](mailto:mouhamadoulamine.diop710@gmail.com)
-![Noisy-le-Grand](https://img.shields.io/badge/Île--de--France-disponible%20tout%20de%20suite-2E7D32)
+![Disponibilité](https://img.shields.io/badge/Disponible-tout%20de%20suite-2E7D32)
+![Mobilité](https://img.shields.io/badge/Mobilité-France%20·%20Suisse%20·%20Belgique%20·%20Luxembourg-555555)
 
 ---
 
@@ -21,7 +22,7 @@ En 10 mois de stage (2023, puis janvier à juillet 2025), j'ai travaillé sur :
 
 Ces analyses portaient sur des données internes, donc elles ne sont pas publiées ici. Les projets ci-dessous reprennent les mêmes méthodes sur des données publiques.
 
-Diplômé ingénieur de l'ESIGELEC en 2026, je cherche un premier poste de Data Analyst ou de consultant BI, partout en France.
+Diplômé ingénieur de l'ESIGELEC en 2026, je cherche un premier poste de Data Analyst ou de consultant BI. J'habite en Île-de-France et je peux m'installer partout en France, en Suisse, en Belgique ou au Luxembourg.
 
 ---
 
